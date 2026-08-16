@@ -1,5 +1,5 @@
 
-class StudentApp1 {
+public class StudentApp1 {
 
     public static void main(String[] args) {
 
@@ -9,13 +9,13 @@ class StudentApp1 {
     }
 }
 
-public class Student1 {
+class Student1 {
 
     String name;
     int age;
     double height;
 
-    public void intput(String name, int age, double height) {
+    public void input(String name, int age, double height) {
         this.name = name;
         this.age = age;
         this.height = height;
