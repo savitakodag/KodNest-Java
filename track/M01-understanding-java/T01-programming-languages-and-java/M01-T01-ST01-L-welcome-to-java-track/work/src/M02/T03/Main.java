@@ -5,21 +5,19 @@ public class Main {
 
     public static void main(String[] args) {
 
-        Scanner scanner = new Scanner(System.in);
+        try (Scanner scanner = new Scanner(System.in)) {
+            System.out.println("Enter your name:");
+            String firstName = scanner.next();
 
-        System.out.println("Enter your name:");
-        String firstName = scanner.next();
+            System.out.println("Enter problems solved:");
+            int problemSolved = scanner.nextInt();
 
-        System.out.println("Enter problems solved:");
-        int problemSolved = scanner.nextInt();
+            System.out.println("Enter assessment percentage:");
+            double assessmentPercentage = scanner.nextDouble();
 
-        System.out.println("Enter assessment percentage:");
-        double assessmentPercentage = scanner.nextDouble();
-
-        System.out.println("Learner: " + firstName);
-        System.out.println("Problems solved: " + problemSolved);
-        System.out.println("Assessment: " + assessmentPercentage);
-
-        scanner.close();
+            System.out.println("Learner: " + firstName);
+            System.out.println("Problems solved: " + problemSolved);
+            System.out.println("Assessment: " + assessmentPercentage);
+        }
     }
 }
